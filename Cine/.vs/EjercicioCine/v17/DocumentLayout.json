@@ -1,0 +1,102 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5E016F40-4C01-45E8-BD9E-B24435591D87}|EjercicioCine\\EjercicioCine.csproj|c:\\users\\familia\\onedrive\\documentos\\sena\\.net\\proyectos\\ejerciciocineversionfinal___74654a9b68846c4___\\ejerciciocine\\ejerciciocine\\controllers\\calificacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E016F40-4C01-45E8-BD9E-B24435591D87}|EjercicioCine\\EjercicioCine.csproj|solutionrelative:ejerciciocine\\controllers\\calificacionescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E016F40-4C01-45E8-BD9E-B24435591D87}|EjercicioCine\\EjercicioCine.csproj|c:\\users\\familia\\onedrive\\documentos\\sena\\.net\\proyectos\\ejerciciocineversionfinal___74654a9b68846c4___\\ejerciciocine\\ejerciciocine\\controllers\\peliculascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E016F40-4C01-45E8-BD9E-B24435591D87}|EjercicioCine\\EjercicioCine.csproj|solutionrelative:ejerciciocine\\controllers\\peliculascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E016F40-4C01-45E8-BD9E-B24435591D87}|EjercicioCine\\EjercicioCine.csproj|c:\\users\\familia\\onedrive\\documentos\\sena\\.net\\proyectos\\ejerciciocineversionfinal___74654a9b68846c4___\\ejerciciocine\\ejerciciocine\\views\\peliculas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5E016F40-4C01-45E8-BD9E-B24435591D87}|EjercicioCine\\EjercicioCine.csproj|solutionrelative:ejerciciocine\\views\\peliculas\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E016F40-4C01-45E8-BD9E-B24435591D87}|EjercicioCine\\EjercicioCine.csproj|c:\\users\\familia\\onedrive\\documentos\\sena\\.net\\proyectos\\ejerciciocineversionfinal___74654a9b68846c4___\\ejerciciocine\\ejerciciocine\\models\\ejerciciocinecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E016F40-4C01-45E8-BD9E-B24435591D87}|EjercicioCine\\EjercicioCine.csproj|solutionrelative:ejerciciocine\\models\\ejerciciocinecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E016F40-4C01-45E8-BD9E-B24435591D87}|EjercicioCine\\EjercicioCine.csproj|c:\\users\\familia\\onedrive\\documentos\\sena\\.net\\proyectos\\ejerciciocineversionfinal___74654a9b68846c4___\\ejerciciocine\\ejerciciocine\\ejerciciocine.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5E016F40-4C01-45E8-BD9E-B24435591D87}|EjercicioCine\\EjercicioCine.csproj|solutionrelative:ejerciciocine\\ejerciciocine.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EjercicioCineContext.cs",
+              "DocumentMoniker": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\EjercicioCine\\Models\\EjercicioCineContext.cs",
+              "RelativeDocumentMoniker": "EjercicioCine\\Models\\EjercicioCineContext.cs",
+              "ToolTip": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\EjercicioCine\\Models\\EjercicioCineContext.cs",
+              "RelativeToolTip": "EjercicioCine\\Models\\EjercicioCineContext.cs",
+              "ViewState": "AQIAADsAAAAAAAAAAAAAAD8AAAAPAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-11T18:09:55.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EjercicioCine.csproj",
+              "DocumentMoniker": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\EjercicioCine\\EjercicioCine.csproj",
+              "RelativeDocumentMoniker": "EjercicioCine\\EjercicioCine.csproj",
+              "ToolTip": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\EjercicioCine\\EjercicioCine.csproj",
+              "RelativeToolTip": "EjercicioCine\\EjercicioCine.csproj",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAAA4AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-03-08T17:15:33.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\EjercicioCine\\Views\\Peliculas\\Index.cshtml",
+              "RelativeDocumentMoniker": "EjercicioCine\\Views\\Peliculas\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\EjercicioCine\\Views\\Peliculas\\Index.cshtml",
+              "RelativeToolTip": "EjercicioCine\\Views\\Peliculas\\Index.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-03-07T21:27:20.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PeliculasController.cs",
+              "DocumentMoniker": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\EjercicioCine\\Controllers\\PeliculasController.cs",
+              "RelativeDocumentMoniker": "EjercicioCine\\Controllers\\PeliculasController.cs",
+              "ToolTip": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\EjercicioCine\\Controllers\\PeliculasController.cs",
+              "RelativeToolTip": "EjercicioCine\\Controllers\\PeliculasController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAkwDsAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-07T21:03:05.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CalificacionesController.cs",
+              "DocumentMoniker": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\EjercicioCine\\Controllers\\CalificacionesController.cs",
+              "RelativeDocumentMoniker": "EjercicioCine\\Controllers\\CalificacionesController.cs",
+              "ToolTip": "C:\\Users\\Familia\\OneDrive\\Documentos\\SENA\\.net\\Proyectos\\EjercicioCineVersionFinal___74654a9b68846c4___\\EjercicioCine\\EjercicioCine\\Controllers\\CalificacionesController.cs",
+              "RelativeToolTip": "EjercicioCine\\Controllers\\CalificacionesController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-03-07T21:02:42.291Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

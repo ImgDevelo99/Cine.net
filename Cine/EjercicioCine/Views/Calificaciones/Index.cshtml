@@ -1,0 +1,40 @@
+﻿@model IEnumerable<EjercicioCine.Models.Calificacione>
+@{
+    ViewData["Title"] = "Top 5 peliculas";
+}
+
+
+<div class="container">
+    <h2>Las 5 mejores peliculas</h2>
+    <canvas id="topRatedMoviesChart" width="400" height="200"></canvas>
+</div>
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script>
+        var movieTitles = @Html.Raw(ViewData["MovieTitles"]);
+        var ratings = @Html.Raw(ViewData["Ratings"]);
+
+        var ctx = document.getElementById('topRatedMoviesChart').getContext('2d');
+        var chart = new Chart(ctx, {
+            type: 'bar',
+            data: {
+                labels: movieTitles,
+                datasets: [{
+                    label: 'Estrellas',
+                    data: ratings,
+                    backgroundColor: 'rgba(0, 0, 0, 0.8)',
+                    borderColor: 'rgba(0, 0, 0, 0)',
+                    borderWidth: 1
+                }]
+            },
+            options: {
+                scales: {
+                    y: {
+                        beginAtZero: true
+                    }
+                }
+            }
+        });
+    </script>
+}

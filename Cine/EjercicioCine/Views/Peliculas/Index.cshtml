@@ -1,0 +1,143 @@
+﻿@model IEnumerable<EjercicioCine.Models.Pelicula>
+
+<style>
+    .movie {
+        border: 1px solid #ddd;
+        padding: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        display: flex;
+        width: 500px;
+        margin: 10px;
+    }
+
+    .movie img {
+            width: 200px;
+            height:200px;
+    }
+
+    .rating {
+        text-align:center;
+        font-size: 0; /* Para eliminar el espacio entre los elementos */
+    }
+
+    .star {
+        display: inline-block;
+        font-size: 24px;
+        cursor: pointer;
+    }
+
+    .star.filled {
+        color: #d90000;
+    }
+
+    .informacion{
+        margin-left:25px;
+    }
+    .peliculas{
+        display:flex;
+        flex-wrap: wrap; /* Esto permite que los divs hijos se envuelvan automáticamente */
+        max-width: 100%; /* Para asegurarse de que el div padre no desborde el contenedor */
+    }
+</style>
+@{
+    ViewData["Title"] = "Peliculas";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<h1>Peliculas</h1>
+@if (User.Identity.IsAuthenticated)
+{
+    <p>
+        <a class="btn btn-success" asp-action="Create">Crear nueva pelicula</a>
+    </p>
+}
+<div class="peliculas">
+    @foreach (var item in Model) {
+        <div class="movie">
+            <div class="imagen">
+                <img src="@item.Imagen">
+                <div class="rating" data-pelicula="@item.PeliculaId">
+                    <span class="star" data-rating="1-@item.PeliculaId">&#9733;</span>
+                    <span class="star" data-rating="2-@item.PeliculaId">&#9733;</span>
+                    <span class="star" data-rating="3-@item.PeliculaId">&#9733;</span>
+                    <span class="star" data-rating="4-@item.PeliculaId">&#9733;</span>
+                    <span class="star" data-rating="5-@item.PeliculaId">&#9733;</span>
+                </div>
+            </div>
+
+        
+            <p class="informacion">
+                Titulo: @item.Titulo<br><br>
+                Autor: @item.Autor<br><br>
+                Descripcion: @item.Descripcion
+                <br><br>
+                @if (User.Identity.IsAuthenticated)
+                {
+                    <a class="btn btn-warning" asp-action="Edit" asp-rou9te-id="@item.PeliculaId">Editar</a>
+                    <a class="btn btn-danger" asp-action="Delete" asp-route-id="@item.PeliculaId">Eliminar</a>
+                }
+            </p>
+            
+        </div>
+
+        <form asp-controller="Calificaciones" method="POST" asp-action="Create">
+            <input type="hidden" name="Pelicula" value="@item.PeliculaId">
+            <input type="hidden" name="Estrellas" value="" id="calificacionId-@item.PeliculaId">
+            <input style="display:none" type="submit" id="btnCalificacion-@item.PeliculaId">
+        </form>
+    }
+</div>
+
+<script>
+    const stars = document.querySelectorAll('.star');
+
+    stars.forEach((star) => {
+        star.addEventListener('mouseover', (event) => {
+            const rating = event.target.getAttribute('data-rating');
+            const [estrellas, peliculaId] = rating.split('-');
+            fillStars(estrellas, peliculaId);
+        });
+
+        star.addEventListener('mouseout', () => {
+            clearStars();
+        });
+
+        star.addEventListener('click', (event) => {
+            const rating = event.target.getAttribute('data-rating');
+            const [estrellas, peliculaId] = rating.split('-');
+            // Aquí puedes enviar la calificación seleccionada y el ID de la película al servidor si es necesario
+
+            Swal.fire({
+                position: "top",
+                icon: "success",
+                title: "Calificaion guardada con exito",
+                showConfirmButton: false,
+                timer: 1500
+            }).then((result) => {
+                if (result.dismiss === Swal.DismissReason.timer) {
+                    var calificacionInput = document.getElementById('calificacionId-'+peliculaId);
+                    calificacionInput.value = estrellas;
+
+                    var btnCalificacion = document.getElementById('btnCalificacion-'+peliculaId);
+                    btnCalificacion.click();
+                }
+            });
+
+
+        });
+    });
+
+    function fillStars(rating, peliculaId) {
+        stars.forEach((star) => {
+            const [starRating, starPeliculaId] = star.getAttribute('data-rating').split('-');
+            star.classList.toggle('filled', starRating <= rating && starPeliculaId === peliculaId);
+        });
+    }
+
+    function clearStars() {
+        stars.forEach((star) => {
+            star.classList.remove('filled');
+        });
+    }
+
+</script>
